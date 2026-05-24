@@ -25,3 +25,8 @@ Scenario: User can't login with an account hasn't been activated
     And Enter login form with registered account
     Then General message "Invalid username or password. Please try again." appears
 
+Scenario: User can reset password
+    Given I navigate to Safe Railway page
+    When I click on "Login" tab
+    And I click on "Forgot Password page" hyperlink 
+    And Enter email "abc@gmail.com" 
